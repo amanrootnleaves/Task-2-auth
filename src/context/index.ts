@@ -8,8 +8,6 @@ export type Context = {
 
 export const context = async ({ request }: { request: Request }): Promise<Context> => {
     try{
-
-    
   const authHeader = request.headers.get("authorization");
 
   let userId: number | undefined;
